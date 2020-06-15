@@ -1,5 +1,5 @@
   * [Home](https://github.com/SamJCKnox/CUEDOS/wiki)
   * [Simple City Generator](https://github.com/SamJCKnox/CUEDOS/wiki/Simple-City-Generator)
-    * [Simple City Generator: Quick Start](https://github.com/SamJCKnox/CUEDOS/wiki/Simple-City-Generator:-Quick-Start)
-    * [Simple City Generator: Results](https://github.com/SamJCKnox/CUEDOS/wiki/Simple-City-Generator:-Results)
-    * [Simple City Generator: Theory](https://github.com/SamJCKnox/CUEDOS/wiki/Simple-City-Generator:-Theory)
+    * [Quick Start](https://github.com/SamJCKnox/CUEDOS/wiki/Simple-City-Generator:-Quick-Start)
+    * [Results](https://github.com/SamJCKnox/CUEDOS/wiki/Simple-City-Generator:-Results)
+    * [Theory](https://github.com/SamJCKnox/CUEDOS/wiki/Simple-City-Generator:-Theory)
