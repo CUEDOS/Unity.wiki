@@ -8,4 +8,4 @@ The following show example cities attempting to replicate downtown Manhattan fro
 
 [2. Results](https://github.com/SamJCKnox/CUEDOS/wiki/Simple-City-Generator:-Results)
 
-[3. Theory] (https://github.com/SamJCKnox/CUEDOS/wiki/Simple-City-Generator:-Theory)
+[3. Theory](https://github.com/SamJCKnox/CUEDOS/wiki/Simple-City-Generator:-Theory)
