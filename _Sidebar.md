@@ -1,9 +1,5 @@
-Home
-Simple City Generator
-Simple City Generator: Quick Start
-Simple City Generator: Theory
-Simple City Generator: Results
-Improved Flocking Algorithm
-Improved Flocking Algorithm: Quick Start
-Improved Flocking Algorithm: Theory
-Improved Flocking Algorithm: Results
+  * [Home](https://github.com/SamJCKnox/CUEDOS/wiki)
+  * [Simple City Generator](https://github.com/SamJCKnox/CUEDOS/wiki/Simple-City-Generator)
+    * [Simple City Generator: Quick Start](https://github.com/SamJCKnox/CUEDOS/wiki/Simple-City-Generator:-Quick-Start)
+    * [Simple City Generator: Results](https://github.com/SamJCKnox/CUEDOS/wiki/Simple-City-Generator:-Results)
+    * [Simple City Generator: Theory](https://github.com/SamJCKnox/CUEDOS/wiki/Simple-City-Generator:-Theory)
