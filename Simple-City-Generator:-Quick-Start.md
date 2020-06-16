@@ -17,7 +17,7 @@ The variables are defined as follows:
 
 * **Floor Area Index (FAI)** - Defined by the area of all the floors of the building divided by the available 'cell' area of the building. 
 
-* **HVariability* - Is the variability in the height of each building defined by a normal distribution. This value is used as the sigma value in the normal distribution.
+* **HVariability** - Is the variability in the height of each building defined by a normal distribution. This value is used as the sigma value in the normal distribution.
 
 * **ARVariabilit** - Is the variability in the aspect ratio of the building from a birds-eye view.
 
