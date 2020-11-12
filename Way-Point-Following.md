@@ -1,5 +1,5 @@
-# Way Point Toolset
-The Way Point Tools Unity package provides the following:
+# Way Point Following
+The [Way Point Tools Unity package](https://github.com/CUEDOS/Unity/blob/master/packages/WayPoint%20Tools.unitypackage) provides the following:
 
 * Custom editor tools used to create paths of way points
 * Way point tracking script used to keep track of the current target way point
