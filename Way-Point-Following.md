@@ -6,6 +6,8 @@ The [Way Point Tools Unity package](https://github.com/CUEDOS/Unity/blob/master/
 * Kinematic Controller used to move an object towards a target way point
 * Look points used to point an object to face points of interest along the path
 
+For a quick start guide [click here](https://github.com/SamJCKnox/CUEDOS/wiki/Way-Point-Following:-Quick-Start)
+
 ## Creating Way Points
 The WayPointManager script is used to create a path of way points in a scene. Way points are represented by the WayPoint class which contains information for the position of the way point and the position of the look point associated with the way point. A look point can be used to aim a camera while travelling between way points.
 
