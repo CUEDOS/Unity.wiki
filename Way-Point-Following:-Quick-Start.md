@@ -5,8 +5,8 @@ Your scene will require two objects:
 * The way point Manager which stores the way point path
 * A drone with a WayPointTracker and KinematicController to track and move towards way points
 
-<img src="https://github.com/CUEDOS/Unity/blob/master/bin/Waypoint%20Images/WayPointManager%20Inspector.png" alt="Manager Inspector" height="300"/>
-<img src="https://github.com/CUEDOS/Unity/blob/master/bin/Waypoint%20Images/KinematicController%20inspector.png" alt="Controller Inspector" height="300"/>
+<img src="https://github.com/CUEDOS/Unity/blob/master/bin/Waypoint%20Images/WayPointManager%20Inspector.png" alt="Manager Inspector"/>
+<img src="https://github.com/CUEDOS/Unity/blob/master/bin/Waypoint%20Images/KinematicController%20inspector.png" alt="Controller Inspector"/>
 
 ## Way Point Manager
 The WayPointManager is used to create a path of way points in a scene. To use the way point Manager, attach the WayPointManager script to an empty game object in the scene. Name the game object something which can be used to identify the path you want to create - the way point Tracker will use the name you choose here to find the Manager during play mode. When dealing with only one path in your scene a name like "WayPoints" is suitable.
