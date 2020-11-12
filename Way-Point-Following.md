@@ -23,6 +23,6 @@ Generally, way points will be suffice for a movement task, however, it can also 
 ## Tracking Way Points
 The WayPointTracker script is used to keep track of which way point should be the target of a controller. A tolerance distance is used to check when the object has come close enough to the current way point. When this distance is reached, the Tracker advances to the next way point.
 
-<img src="https://github.com/CUEDOS/Unity/blob/master/bin/Waypoint%20Images/WayPointTracker%20inspector.png" alt="Tracker Inspector" height="300"/>
+<img src="https://github.com/CUEDOS/Unity/blob/master/bin/Waypoint%20Images/WayPointTracker%20inspector.png" alt="Tracker Inspector"/>
 
 Other scripts may use the WayPointTracker by calling the GetCurrentWayPoint, GetCurrentLookPoint and GetCurrentWayPointData functions.
