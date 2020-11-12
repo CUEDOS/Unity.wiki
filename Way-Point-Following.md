@@ -17,4 +17,12 @@ To add a way point, click the Add WayPoint button. A new way point will be added
 
 ### Look Points
 Generally, way points will be suffice for a movement task, however, it can also be useful to specify a point to look at during travel. Every way point has a look point for exactly this. By default these points are hidden to reduce clutter in the scene, but can be shown by ticking the Show LookPoints field in the WayPointManager script. Look points are represented by spheres bearing the colour specified in the LookPoint Colour field (default is blue). Look points are connected by lines to their way point position.
+
 <img src="https://github.com/CUEDOS/Unity/blob/master/bin/Waypoint%20Images/WayPointManager%20look%20points.png" alt="Look Points" height="300"/>
+
+## Tracking Way Points
+The WayPointTracker script is used to keep track of which way point should be the target of a controller. A tolerance distance is used to check when the object has come close enough to the current way point. When this distance is reached, the Tracker advances to the next way point.
+
+<img src="https://github.com/CUEDOS/Unity/blob/master/bin/Waypoint%20Images/WayPointTracker%20inspector.png" alt="Tracker Inspector" height="300"/>
+
+Other scripts may use the WayPointTracker by calling the GetCurrentWayPoint, GetCurrentLookPoint and GetCurrentWayPointData functions.
