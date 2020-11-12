@@ -1,11 +1,14 @@
 # Getting Started
 If you haven't already, follow the instructions to [install Unity](https://github.com/SamJCKnox/CUEDOS/wiki/Installing-Unity). Afterward, open your Unity Project and import the [Way Point Tools Unity package](https://github.com/CUEDOS/Unity/blob/master/packages/WayPoint%20Tools.unitypackage)
 
-Your scene will require two objects:
-* The way point Manager which stores the way point path
-* A drone with a WayPointTracker and KinematicController to track and move towards way points
+## Your scene will require two objects:
+### The way point Manager, which stores the way point path
 
 <img src="https://github.com/CUEDOS/Unity/blob/master/bin/Waypoint%20Images/WayPointManager%20Inspector.png" alt="Manager Inspector"/>
+
+
+### A drone with a WayPointTracker and KinematicController to track and move towards way points
+
 <img src="https://github.com/CUEDOS/Unity/blob/master/bin/Waypoint%20Images/KinematicController%20inspector.png" alt="Controller Inspector"/>
 
 ## Way Point Manager
