@@ -20,14 +20,12 @@ public void ResetExperiment(Dictionary<string, float> dict)
             {
                 GetType().GetField(kvp.Key).SetValue(this, kvp.Value);
             }
-            
             // Clear environment
             var agents = GameObject.FindGameObjectsWithTag("UAV");
             foreach (var agent in agents)
             {
                 DestroyImmediate(agent);
             }
-            
             //Reset variables
             Density = 0f;
             Number = 0f;
