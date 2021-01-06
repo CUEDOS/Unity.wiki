@@ -1,5 +1,3 @@
-# Experiment Manager
-
 The Experiment Manager is a tool that can be used with any script and will change independent variables and record dependent variables. 
 
 ![](https://github.com/CUEDOS/Unity/blob/master/bin/ExpManager%20Images/Interface.jpg)
