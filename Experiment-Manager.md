@@ -14,22 +14,23 @@ You MUST have a `ResetExperiment` which takes `Dict<string, float>` as the sole 
 
 ``` 
 public void ResetExperiment(Dictionary<string, float> dict)
-        {
-            // Set new variables
-            foreach (var kvp in dict)
-            {
-                GetType().GetField(kvp.Key).SetValue(this, kvp.Value);
-            }
-            // Clear environment
-            var agents = GameObject.FindGameObjectsWithTag("UAV");
-            foreach (var agent in agents)
-            {
-                DestroyImmediate(agent);
-            }
-            //Reset variables
-            Density = 0f;
-            Number = 0f;
-        }
+{
+    // Set variables - CRUCIAL
+    foreach (var kvp in dict)
+    {
+        GetType().GetField(kvp.Key).SetValue(this, kvp.Value);
+    }
+    
+    // Destroy agents
+    var agents = GameObject.FindGameObjectsWithTag("UAV");
+    foreach (var agent in agents)
+    {
+        DestroyImmediate(agent);
+    }
+    
+    //Reset variables
+    Density = 0f;
+}
 ```
 
 ## Experiment variables
