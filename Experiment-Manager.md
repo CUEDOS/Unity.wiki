@@ -12,7 +12,7 @@ The Experiment Manager is a tool that can be used with any script and will chang
 
 You MUST have a `ResetExperiment` which takes `Dict<string, float>` as the sole argument in your target script. An example is below:
 
-` 
+``` 
 public void ResetExperiment(Dictionary<string, float> dict)
         {
             // Set new variables
@@ -30,7 +30,7 @@ public void ResetExperiment(Dictionary<string, float> dict)
             Density = 0f;
             Number = 0f;
         }
-`
+```
 
 ## Experiment variables
 
