@@ -4,8 +4,7 @@ The UoM is responsible for delivering a number of components of the [CASCADE](ht
 around scalable urban operations, including safety case generation, urban security, and social
 acceptance. These deliverables will be demonstrated in the form of an integrated simulation
 environment that provides a platform for internal collaboration between UoM work packages and
-with CASCADE partners. The deliverable will be released and demonstrated at the CASCADE
-Collaboration Workshop 22nd June 2020.
+with CASCADE partners. 
 
 ## Aim
 To develop a drone urban operations multiphysics simulation tool for collaborative integration,
