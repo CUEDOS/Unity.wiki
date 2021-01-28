@@ -6,6 +6,7 @@ to visually track a drone using standard image processing techniques. The primar
 
 # Usage instructions
 Download the  demo asset package and import into a new Unity project. Goto to the unity asset store and download the OpenCV+Unity asset. Advistory: this is a paid for asset, currently retailing at ~£80+VAT. There is a free OpenCV library available for Unity but this is no longer supported and the documentation is light.
+
 <img src="https://github.com/CUEDOS/Unity/blob/master/bin/Image%20processing%20demo%20images/open%20cv%20for%20unity.png" alt="drawing" width="300"/>
 
 *OpenCV+Unity asset pack*
