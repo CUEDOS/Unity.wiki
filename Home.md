@@ -23,4 +23,4 @@ demonstration and evaluation of systems and technology concepts developed as par
 
 [6. Advanced Drone Prefab](https://github.com/ethbond/Advanced-Drone-Prefab/wiki)
 
-[7. Image processing for drone tracking demo](https://github.com/ethbond/Advanced-Drone-Prefab/wiki)
+[7. Image processing for drone tracking demo](https://github.com/CUEDOS/Unity/wiki/Image-processing-for-drone-tracking-using-OpenCV-Unity)
