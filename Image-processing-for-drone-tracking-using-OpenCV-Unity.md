@@ -17,3 +17,4 @@ Open the scene called 'Drone vision based tracking demo'. Read on screen instruc
 
 *Demo screen shot*
 
+Example video at https://youtu.be/kGG3XEhFWVw
