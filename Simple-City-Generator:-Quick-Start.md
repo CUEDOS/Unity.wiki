@@ -3,11 +3,11 @@ If you haven't already, follow the instructions to [install Unity](https://githu
 
 1. To generate a city, drag the prefab into the hierarchy
 
-<img src="https://github.com/SamJCKnox/CUEDOS/blob/master/bin/QuickStart1.jpg" alt="drawing" width="500"/>
+<img src="https://github.com/CUEDOS/Unity/blob/master/bin/CityGenerator/QuickStart1.jpg" alt="drawing" width="500"/>
 
 2. The variables for the city generator are shown in the editor. These variables correspond to the architecture of the city
 
-<img src="https://github.com/SamJCKnox/CUEDOS/blob/master/bin/QuickStart2.jpg" alt="drawing" width="500"/>
+<img src="https://github.com/CUEDOS/Unity/blob/master/bin/CityGenerator/QuickStart2.jpg" alt="drawing" width="500"/>
 
 The variables are defined as follows:
 
