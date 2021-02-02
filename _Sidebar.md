@@ -12,6 +12,7 @@
     * [Components](https://github.com/CUEDOS/Unity/wiki/Components)
     * [Installation Instructions](https://github.com/ethbond/Advanced-Drone-Prefab/wiki/5.-Installation-Instructions)
     * [Example Use Case](https://github.com/CUEDOS/Unity/wiki/Example-use-case)
+  * [Rx Tx Module](https://github.com/CUEDOS/Unity/wiki/Rx-Tx-Module)
 
 
 
