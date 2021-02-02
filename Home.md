@@ -21,6 +21,6 @@ demonstration and evaluation of systems and technology concepts developed as par
 
 [5. Experiment Manager](https://github.com/CUEDOS/Unity/wiki/Experiment-Manager)
 
-[6. Advanced Drone Prefab](https://github.com/ethbond/Advanced-Drone-Prefab/wiki)
+[6. Advanced Drone Prefab](https://github.com/CUEDOS/Unity/wiki/Advance-Drone-Prefab-Home)
 
 [7. Image processing for drone tracking demo](https://github.com/CUEDOS/Unity/wiki/Image-processing-for-drone-tracking-using-OpenCV-Unity)
