@@ -2,7 +2,7 @@
 
 The UoM is responsible for delivering a number of components of the [CASCADE](https://cascadeuav.com/) program
 around scalable urban operations, including safety case generation, urban security, and social
-acceptance. These deliverables will be demonstrated in the form of an integrated simulation
+acceptance. These deliverables are demonstrated in the form of an integrated simulation
 environment that provides a platform for internal collaboration between UoM work packages and
 with CASCADE partners. 
 
