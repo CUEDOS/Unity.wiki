@@ -1,6 +1,6 @@
 # Data Acquisition
 
-The [Data Acquisition Unity package](https://github.com/CUEDOS/Unity/blob/master/packages/Data%20Acquisition%20Tool.unitypackage) provides a tool which finds all fields and value-returning-methods in any monobehaviour-derived script and saves their values at a specified frequency to the specified tab separated text file.
+The [Data Acquisition Unity package](https://github.com/CUEDOS/Unity/alphas/Data%20Acquisition%20Tool.unitypackage) provides a tool which finds all fields and value-returning-methods in any monobehaviour-derived script and saves their values at a specified frequency to the specified tab separated text file.
 
 ## Selecting Fields to Save
 The SaveData script may be attached to any object in the scene. However, due to the nature Unity's drag and drop features, it is usually best to attach SaveData to the object with the most scripts you want to save data from.
