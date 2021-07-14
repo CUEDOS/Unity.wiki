@@ -26,6 +26,9 @@ This rule finds all colliders in the SOI and calculates a repulsive velocity fro
 For all agents in the SOI, the dot product between each agent's migration vector is found. If the dot product is positive, meaning the angle between the two migration vectors is less than 90 degrees, then there will be an attractive force. The direction of the resultant velocity is orthogonal to the migration vector of the agent who is calculating the velocity. This is shown in the below figure as the velocity component of lane formation being orthogonal to its migration vector. The force is also in the same plane as the vector between the two calculating agents. This is shown by the velocity component being in the plane of both agents and the i_th_ agent's migration vector.
 
 ![](https://github.com/CUEDOS/Unity/blob/master/bin/Flocking%20Images/LaneFormationSchematic3D.png)
+![](https://github.com/CUEDOS/Unity/blob/master/bin/Flocking%20Images/LFEquation.png)
 
-[//]: <> (v_i^{LF}=g^{LF}\sum_j\frac{M_i\cdot M_j}{\left |M_i  \right |\left | M_j \right |}\frac{\left | M_i \right |^2x_{ij}-(M_i\cdot x_{ij})M_i}{\left | \left | M_i \right |^2x_{ij}-(M_i\cdot x_{ij})M_i \right |} \exp \left[ {-\frac{1}{2} \left( \frac{\left | x_{ij} \right |}{\sigma}\right )^2}\right ])
+<!-- v_i^{LF}=g^{LF}\sum_j\frac{M_i\cdot M_j}{\left |M_i  \right |\left | M_j \right |}\frac{\left | M_i \right |^2x_{ij}-(M_i\cdot x_{ij})M_i}{\left | \left | M_i \right |^2x_{ij}-(M_i\cdot x_{ij})M_i \right |} \exp \left[ {-\frac{1}{2} \left( \frac{\left | x_{ij} \right |}{\sigma}\right )^2}\right ] -->
 
+## Selective Alignment
+This rule and orthogonal separation both rely on the fact that agents are closing on each other. 
