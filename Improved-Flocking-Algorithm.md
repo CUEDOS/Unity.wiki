@@ -24,4 +24,5 @@ This rule finds all colliders in the SOI and calculates a repulsive velocity fro
 
 ## Lane Formation
 For all agents in the SOI, the dot product between each agent's migration vector is found. If the dot product is positive, meaning the angle between the two migration vectors is less than 90 degrees, then there will be an attractive force. The direction of the resultant velocity is orthogonal to the migration vector of the agent who is calculating the velocity. This is shown in the below figure as the velocity component of lane formation being orthogonal to its migration vector. The force is also in the same plane as the vector between the two calculating agents. This is shown by the velocity component being in the plane of both agents and the i_th_ agent's migration vector.
+
 ![](https://github.com/CUEDOS/Unity/blob/master/bin/Flocking%20Images/LaneFormationSchematic3D.png)
