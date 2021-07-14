@@ -1,1 +1,23 @@
-Improved Flocking Algorithm
+This flocking algorithm has roots in the Reynold's flocking realm, however, has been updated and changed with several new rules.
+
+Movement is performed using a quasi-kinetic method. A Rigidbody is used for the main movement of the agent, however, the velocity is directly updated by the flocking algorithm every FixedTimestep.
+
+Currently, the rules in the flocking algorithm are:
+- Migration
+- Intersection
+- Separation
+- Lane Formation
+- Selective Alignment
+- Orthogonal Separation
+
+Overall
+The rules are calculated individually and multiplied by their respective gains. A gain of 0 means the rule is not used. A sum of all rules is made and then normalized. This means that the resultant velocity of each rule can be greater than the speed and acts as a "weighting". The final unit vector is then multiplied by the agent's desired speed and set in the RigidBody. The useful part about the "weighting" is that you are able to set the preference to a particular rule, for example, setting Lane Formation to 20, which would largely override the migration rule in many instances. It also means that some rules can be based on the number of agents in its sphere of influence (SOI). If there are lots of agents close to the agent, the separation vector can be very large and again override any other rule.
+
+Migration
+This is a simple rule which aims to get the agent to its destination. The normalization for this rule is to use the unit vector to the migration point and multiply this by the gain and the desired speed of the agent.
+
+Intersection
+This rule requires Vortices, Sinks, and/or Sources, all of which can be found in the Flocking source folder. These are global infrastructure and are to be added to non-agent GameObjects. Agents search for all intersection-based scripts and use them to apply forces on themselves in each flocking loop.
+
+Separation
+This rule finds all colliders in the SOI and calculates a repulsive velocity from all. The tuning of the rule can be applied through the gain, but also the standard deviation. The rule is weighted by a normal distribution and hence, the standard deviation sets the distance in which an agent will experience 61% of the separation force. 
