@@ -31,7 +31,13 @@ For all agents in the SOI, the dot product between each agent's migration vector
 <!-- v_i^{LF}=g^{LF}\sum_j\frac{M_i\cdot M_j}{\left |M_i  \right |\left | M_j \right |}\frac{\left | M_i \right |^2x_{ij}-(M_i\cdot x_{ij})M_i}{\left | \left | M_i \right |^2x_{ij}-(M_i\cdot x_{ij})M_i \right |} \exp \left[ {-\frac{1}{2} \left( \frac{\left | x_{ij} \right |}{\sigma}\right )^2}\right ] -->
 
 ## Selective Alignment
-This rule and orthogonal separation both rely on the fact that agents are closing on each other. This can be calculated by taking the dot product of the relative velocity and the vector between the agents. If the result is positive, the agents are getting closer, if it's negative they are moving apart. The magnitude of the dot product is the speed at which they are closing. Selective alignment is a rule which imposes another agent's velocity onto an agent with a weight that depends on distance and closing dot product.
+This rule and orthogonal separation both rely on the fact that agents are closing on each other. This can be calculated by taking the dot product of the relative velocity and the vector between the agents. If the result is positive, the agents are getting closer, if it's negative they are moving apart. The magnitude of the dot product is the speed at which they are closing. Selective alignment is a rule which imposes another agent's velocity onto an agent with a weight that depends on distance and closing dot product. Note: The closing dot product is clamped between 0 and 1 (no force for agents diverging).
 
 ![](https://github.com/CUEDOS/Unity/blob/master/bin/Flocking%20Images/SelectiveAlignmentEquation.png)
 
+<!-- v_i^{SA}=g^{SA}\sum_j v_j \frac{v_{ij}\cdot x_{ij}}{\left |v_{ij}  \right |\left | x_{ij} \right |} \exp \left[ {-\frac{1}{2} \left( \frac{\left | x_{ij} \right |}{\sigma}\right )^2}\right ] -->
+
+## Orthogonal Separation
+This rule is weighted the same as selective alignment with distance and the closing dot product however the direction is found using the cross product between the two agents' velocity. This generates velocities in opposite directions for each agent out of the plane of travel.
+
+![](https://github.com/CUEDOS/Unity/blob/master/bin/Flocking%20Images/OrthSepSchem.png)
