@@ -4,11 +4,12 @@ Movement is performed using a quasi-kinetic method. A Rigidbody is used for the 
 
 Currently, the rules in the flocking algorithm are:
 * Migration
-* Intersection
 * Separation
 * Lane Formation
 * Selective Alignment
 * Orthogonal Separation
+
+Additionally, it is possible to apply global potential field rules to create intersections, fixed lanes, no entry zones, etc.
 
 ## Overall
 The rules are calculated individually and multiplied by their respective gains. A gain of 0 means the rule is not used. A sum of all rules is made and then normalized. This means that the resultant velocity of each rule can be greater than the speed and acts as a "weighting". The final unit vector is then multiplied by the agent's desired speed and set in the RigidBody. The useful part about the "weighting" is that you are able to set the preference to a particular rule, for example, setting Lane Formation to 20, which would largely override the migration rule in many instances. It also means that some rules can be based on the number of agents in its sphere of influence (SOI). If there are lots of agents close to the agent, the separation vector can be very large and again override any other rule.
